@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tortillería La Tradición</title>
+
+  <style>
+    body{
+      margin:0;
+      font-family: Arial, sans-serif;
+      background:#F58027;
+      color:#F54D27;
+    }
+
+    header{
+      background:#F5BE27;
+      color:white;
+      text-align:center;
+      padding:30px;
+    }
+
+    nav{
+      background:#F57327;
+      padding:15px;
+      text-align:center;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 15px;
+      font-weight:bold;
+    }
+
+    .hero{
+      background:url('https://images.unsplash.com/photo-1601050690597-df0568f70950?q=80&w=1200&auto=format&fit=crop') center/cover;
+      height:350px;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      color:white;
+      text-shadow:2px 2px 5px black;
+      font-size:40px;
+      font-weight:bold;
+    }
+
+    .container{
+      width:90%;
+      max-width:1000px;
+      margin:auto;
+      padding:30px 0;
+    }
+
+    .card{
+      background:white;
+      padding:25px;
+      margin-bottom:25px;
+      border-radius:12px;
+      box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    h2{
+      color:#c0392b;
+    }
+
+    ul, ol{
+      line-height:1.8;
+    }
+
+    .galeria{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .galeria img{
+      width:100%;
+      border-radius:10px;
+      height:220px;
+      object-fit:cover;
+    }
+
+    footer{
+      background:#F59527;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:30px;
+    }
+
+    button{
+      background:#F2AC29;
+      border:none;
+      color:white;
+      padding:12px 20px;
+      border-radius:8px;
+      cursor:pointer;
+      font-size:16px;
+    }
+
+    button:hover{
+      background:#d35400;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Tortillería "Doña Juana"</h1>
+    <p>Las mejores tortillas hechas al momento</p>
+  </header>
+
+  <nav>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#preparacion">Preparación</a>
+    <a href="#galeria">Galería</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <div class="hero">
+    Tortillas 100% Mexicanas
+  </div>
+
+  <div class="container">
+
+    <section id="nosotros" class="card">
+      <h2>Sobre Nosotros</h2>
+      <p>
+        Nuestras tortillas son echas a mano,con una rica preparacion.
+      </p>
+    </section>
+
+    <section id="preparacion" class="card">
+      <h2>¿Cómo preparamos las tortillas?</h2>
+
+      <h3>Ingredientes</h3>
+      <ul>
+        <li>Maíz nixtamalizado</li>
+        <li>Agua</li>
+        <li>Cal</li>
+      </ul>
+
+      <h3>Proceso de preparación</h3>
+      <ol>
+        <li>Se cocina el maíz con agua y cal.</li>
+        <li>El maíz se deja reposar varias horas.</li>
+        <li>Se lava cuidadosamente para obtener el nixtamal.</li>
+        <li>El nixtamal se muele hasta formar masa.</li>
+        <li>La masa pasa a la máquina tortilladora.</li>
+        <li>Las tortillas se cocinan en un comal caliente.</li>
+        <li>Finalmente se empacan calientes y frescas.</li>
+      </ol>
+
+      <button onclick="mostrarMensaje()">
+        Ver mensaje
+      </button>
+    </section>
+
+    <section id="galeria" class="card">
+      <h2>Galería</h2>
+
+      <div class="galeria">
+        <img src="https://images.unsplash.com/photo-1615870216519-2f9fa575fa5c?q=80&w=1200&auto=format&fit=crop" alt="Tortillas">
+        
+        <img src="https://images.unsplash.com/photo-1552332386-f8dd00dc2f85?q=80&w=1200&auto=format&fit=crop" alt="Maíz">
+        
+        <img JFIF="https://images.unsplash.com/photo-5d2e616d-1273-4bfc-8cb6-d40d67bc23f8?q=80&w=1200&auto=format&fit=crop" alt="Tortillería">
+      </div>
+    </section>
+
+    <section id="contacto" class="card">
+      <h2>Contacto</h2>
+      <p><strong>Dirección:</strong> Calle Principal #123</p>
+      <p><strong>Teléfono:</strong> 953-000-0000</p>
+      <p><strong>Horario:</strong> 6:00 AM - 8:00 PM</p>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>© 2026 Tortillería La Tradición | Hecho en México</p>
+  </footer>
+
+  <script>
+    function mostrarMensaje(){
+      alert("¡Gracias por visitar Tortillería "Doña Juana"!");
+    }
+  </script>
+
+</body>
+</html>
